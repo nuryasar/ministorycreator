@@ -13,7 +13,7 @@
 Make sure Python is installed.
 
 ```bash
-python storytello.py
+python ministorycreator.py
 
 ## 🧪 Sample Input
 Choose story type: adventure
